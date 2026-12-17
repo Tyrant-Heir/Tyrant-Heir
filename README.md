@@ -94,8 +94,8 @@ My approach to AI development focuses on:
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mahdi2001sha&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" height="165" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahdi2001sha&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Tyrant-Heir&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tyrant-Heir&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most Used Languages" />
 </p>
 
 ---
@@ -111,7 +111,7 @@ I'm always interested in connecting with developers, AI engineers, researchers, 
   <a href="mailto:mahdi1380shafizadeh@outlook.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/Mahdi2001sha">
+  <a href="https://github.com/Tyrant-Heir">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
